@@ -1,0 +1,86 @@
+2026-11-27T11:11:58.805924500Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:11:58.832896400Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:11:59.085907200Z	amina@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:11:59.092899800Z	amina@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:11:59.236899Z	yassine@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:11:59.241901300Z	yassine@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:15:06.800359500Z	admin@ds.local	CONNEXION	REFUS	E-mail ou mot de passe incorrect.
+2026-11-27T11:15:21.042449600Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:15:21.060453400Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:16:25.927341300Z	admin@ds.local	AJOUTER	OK	Opération effectuée.
+2026-11-27T11:16:25.978341500Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:17:47.136205300Z	admin@ds.local	MODIFIER_SALLE	OK	Opération effectuée.
+2026-11-27T11:17:47.170630200Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:18:07.389589100Z	admin@ds.local	SUPPRIMER_SALLE	REFUS	Cette salle a des réservations. Vous pouvez la rendre indisponible.
+2026-11-27T11:18:23.489568800Z	admin@ds.local	SUPPRIMER_SALLE	REFUS	Cette salle a des réservations. Vous pouvez la rendre indisponible.
+2026-11-27T11:18:42.095404200Z	admin@ds.local	SUPPRIMER_SALLE	REFUS	Cette salle a des réservations. Vous pouvez la rendre indisponible.
+2026-11-27T11:18:48.670326800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:18:50.672886400Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:21:41.371183900Z	admin@ds.local	SUPPRIMER_SALLE	REFUS	Cette salle a des réservations. Vous pouvez la rendre indisponible.
+2026-11-27T11:21:58.593084400Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:22:04.049761200Z	admin@ds.local	SUPPRIMER_SALLE	OK	Opération effectuée.
+2026-11-27T11:22:04.088500800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:24:08.239070200Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:24:08.278080300Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:24:21.697212500Z	admin@ds.local	SUPPRIMER_SALLE	OK	Opération effectuée.
+2026-11-27T11:24:21.744212200Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:24:46.876108500Z	admin@ds.local	AJOUTER_SALLE	OK	Opération effectuée.
+2026-11-27T11:24:46.913237800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:25:00.861368600Z	admin@ds.local	MODIFIER_SALLE	OK	Opération effectuée.
+2026-11-27T11:25:00.899180Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:25:06.695333800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:36:07.741657600Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:36:07.794655600Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:36:32.917130Z	admin@ds.local	AJOUTER_SALLE	OK	Opération effectuée.
+2026-11-27T11:36:32.945058600Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:36:47.923784600Z	admin@ds.local	SUPPRIMER_SALLE	OK	Opération effectuée.
+2026-11-27T11:36:47.958736800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:36:57.939262800Z	admin@ds.local	MODIFIER_SALLE	OK	Opération effectuée.
+2026-11-27T11:36:57.973260100Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:37:58.529705400Z	admin@ds.local	AJOUTER	OK	Opération effectuée.
+2026-11-27T11:37:58.575738800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:38:02.869500300Z	admin@ds.local	EXPORTER_CSV	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-1.csv
+2026-11-27T11:38:05.204217700Z	admin@ds.local	EXPORTER_CSV	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-1.csv
+2026-11-27T11:38:17.806266900Z	admin@ds.local	EXPORTER_CSV	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-1.csv
+2026-11-27T11:38:56.372142Z	admin@ds.local	MODIFIER	OK	Opération effectuée.
+2026-11-27T11:38:56.387112100Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:39:02.203553Z	admin@ds.local	SAUVEGARDER	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-1.bin
+2026-11-27T11:39:13.030249400Z	admin@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T11:39:59.314400800Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:40:54.223074400Z	amina@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:40:54.228035300Z	amina@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:41:50.425397200Z	amina@ds.local	AJOUTER	OK	Opération effectuée.
+2026-11-27T11:41:50.447996200Z	amina@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:42:13.272658400Z	amina@ds.local	MODIFIER	OK	Opération effectuée.
+2026-11-27T11:42:13.292665100Z	amina@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:42:19.123272600Z	amina@ds.local	EXPORTER_CSV	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-2.csv
+2026-11-27T11:42:23.067756800Z	amina@ds.local	SAUVEGARDER	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-2.bin
+2026-11-27T11:42:25.960463800Z	amina@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T11:44:17.287603100Z	yassine@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T11:44:17.292567200Z	yassine@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:48:33.431110300Z	yassine@ds.local	AJOUTER	OK	Opération effectuée.
+2026-11-27T11:48:33.461047800Z	yassine@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:48:52.795624600Z	yassine@ds.local	MODIFIER	OK	Opération effectuée.
+2026-11-27T11:48:52.807494300Z	yassine@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T11:48:56.242771200Z	yassine@ds.local	EXPORTER_CSV	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-3.csv
+2026-11-27T11:48:59.492556400Z	yassine@ds.local	SAUVEGARDER	OK	Fichier sur le serveur : C:\Users\HP\OneDrive\Desktop\s3\java II\Projet_ds\exports\reservations-3.bin
+2026-11-27T12:02:12.078296300Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:02:12.111528200Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T12:02:12.145221400Z	admin@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T12:02:12.316194500Z	amina@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:02:12.321195500Z	amina@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T12:02:12.329197100Z	amina@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T12:02:12.455195500Z	yassine@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:02:12.461195500Z	yassine@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T12:02:12.467241100Z	yassine@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T12:03:03.402413600Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:03:03.538413300Z	admin@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T12:03:03.674413300Z	admin@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T12:03:04.353490600Z	amina@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:03:04.368496300Z	amina@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T12:03:04.381489400Z	amina@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T12:03:04.537648600Z	yassine@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:03:04.545486800Z	yassine@ds.local	CONSULTER	OK	Données actualisées.
+2026-11-27T12:03:04.551572800Z	yassine@ds.local	RELIRE	OK	Sauvegarde relue.
+2026-11-27T12:08:08.994917100Z	admin@ds.local	CONNEXION	OK	Connexion réussie.
+2026-11-27T12:08:09.023167400Z	admin@ds.local	CONSULTER	OK	Données actualisées.
